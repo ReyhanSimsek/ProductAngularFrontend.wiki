@@ -1,0 +1,1 @@
+Bu sayfada ürünlerin listelerine ulaşabilirsiniz.
